@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../logic/diagnosa.dart';
 import '../theme/app_theme.dart';
 import '../utils/format.dart';
+import '../widgets/anatomy_highlight.dart';
 import '../widgets/bar_skor.dart';
 import '../widgets/status_chip.dart';
 import 'detail_screen.dart';
@@ -196,7 +197,16 @@ class _KartuUtama extends StatelessWidget {
                     Text('Tentang penyakit', style: textTheme.titleMedium),
                     const SizedBox(height: 6),
                     Text(penyakit.deskripsi, style: textTheme.bodyMedium),
-                    const SizedBox(height: 16),
+                    const SizedBox(height: 20),
+                    Text('Visualisasi anatomi', style: textTheme.titleMedium),
+                    const SizedBox(height: 6),
+                    Text(
+                      'Model 3D interaktif menunjukkan area yang terkena penyakit.',
+                      style: textTheme.bodySmall,
+                    ),
+                    const SizedBox(height: 10),
+                    AnatomyHighlight(areas: penyakit.area),
+                    const SizedBox(height: 20),
                     Text('Penanganan awal', style: textTheme.titleMedium),
                     const SizedBox(height: 6),
                     Text(penyakit.solusi, style: textTheme.bodyMedium),

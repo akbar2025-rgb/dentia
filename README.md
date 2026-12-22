@@ -11,6 +11,18 @@ Basis pengetahuan diambil dari notebook
 ## Fitur
 
 - Pencarian dan pemilihan gejala yang dikelompokkan per kategori.
+- Model anatomi gigi interaktif: layar anatomi menampilkan embed resmi
+  Sketchfab "Mouth" oleh TaddyModels lewat WebView (ketuk tombol putar pada
+  pemutar untuk mulai berinteraksi; membutuhkan internet). Bila embed gagal
+  dimuat, aplikasi menampilkan pesan beserta tombol "Coba lagi". Tidak ada
+  model offline buatan sendiri pada layar anatomi.
+- Visualisasi anatomi pada hasil diagnosis: untuk semua penyakit, aplikasi
+  menanam embed resmi BioDigital "Inside the Tooth" (widget yang sama dengan
+  MSD Manuals) lewat WebView, disertai label area yang terkena. Fitur ini
+  membutuhkan internet dan WebView yang mutakhir; terdapat tombol Reset
+  untuk memuat ulang embed, dan bila embed gagal dimuat aplikasi menampilkan
+  pesan beserta tombol "Coba lagi". Tidak ada visualisasi offline pada
+  halaman hasil.
 - Hasil diagnosis berperingkat dengan status Terbukti, Kemungkinan, atau
   Kurang mungkin.
 - Detail perhitungan lengkap: fuzzifikasi, aturan fuzzy aktif, defuzzifikasi,
@@ -58,9 +70,9 @@ flutter build apk --release --split-per-abi
 
 Hasil build ada di `build/app/outputs/flutter-apk/`:
 
-- `app-arm64-v8a-release.apk` (sekitar 17,5 MB) untuk HP Android modern.
-- `app-armeabi-v7a-release.apk` (sekitar 14,9 MB) untuk perangkat 32-bit.
-- `app-x86_64-release.apk` (sekitar 18,9 MB) untuk emulator.
+- `app-arm64-v8a-release.apk` (sekitar 17,8 MB) untuk HP Android modern.
+- `app-armeabi-v7a-release.apk` (sekitar 15,2 MB) untuk perangkat 32-bit.
+- `app-x86_64-release.apk` (sekitar 19,3 MB) untuk emulator.
 
 Pasang ke perangkat:
 
@@ -81,15 +93,15 @@ flutter test
 
 Unit test memverifikasi fungsi keanggotaan fuzzy, defuzzifikasi, bobot BWM, dan
 hasil diagnosa. Widget test menjalankan alur pilih gejala, diagnosa, detail,
-status terbukti, pencarian kosong, lembar metode, tombol Escape, dan tata letak
-layar sempit.
+status terbukti, pencarian kosong, model anatomi, lembar metode, tombol Escape,
+serta tata letak layar sempit.
 
 ## Struktur
 
 - `lib/data/`: basis pengetahuan dan bobot BWM hasil ekstraksi notebook.
 - `lib/logic/`: backward chaining dan inferensi fuzzy Tsukamoto.
 - `lib/models/`: model penyakit, aturan, kelompok gejala, dan bobot BWM.
-- `lib/screens/`: layar konsultasi, hasil, dan detail perhitungan.
+- `lib/screens/`: layar konsultasi, anatomi, hasil, dan detail perhitungan.
 - `lib/theme/`: warna, tipografi, dan tema aplikasi.
 - `lib/utils/`: format angka desimal koma.
 - `lib/widgets/`: komponen tampilan dan grafik fungsi keanggotaan.

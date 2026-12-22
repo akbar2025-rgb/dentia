@@ -1,3 +1,15 @@
+enum AreaAnatomi {
+  pulpa,
+  dentin,
+  email,
+  gusi,
+  periapikal,
+  periodontal,
+  permukaan,
+  mukosa,
+  oklusi,
+}
+
 class Penyakit {
   const Penyakit({
     required this.kode,
@@ -7,6 +19,7 @@ class Penyakit {
     required this.kategori,
     required this.deskripsi,
     required this.solusi,
+    required this.area,
   });
 
   final String kode;
@@ -16,4 +29,5 @@ class Penyakit {
   final String kategori;
   final String deskripsi;
   final String solusi;
+  final Set<AreaAnatomi> area;
 }

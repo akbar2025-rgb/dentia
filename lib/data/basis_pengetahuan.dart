@@ -62,6 +62,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Penyakit Pulpa & Periapikal",
     deskripsi: "Peradangan ringan pada pulpa yang masih dapat pulih bila penyebabnya (misalnya karies atau tambalan bocor) dihilangkan. Nyeri tajam muncul akibat rangsangan dan hilang segera setelah rangsangan dihentikan.",
     solusi: "Menghindari pemicu ngilu (makanan dan minuman terlalu dingin, panas, atau manis), menjaga kebersihan gigi, dan segera memeriksakan diri ke dokter gigi untuk menghilangkan penyebabnya sebelum peradangan menjadi ireversibel.",
+    area: {AreaAnatomi.pulpa, AreaAnatomi.dentin},
   ),
   "P2": Penyakit(
     kode: "P2",
@@ -71,6 +72,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Penyakit Pulpa & Periapikal",
     deskripsi: "Peradangan pulpa berat yang tidak dapat pulih kembali. Ditandai nyeri spontan, berdenyut, bertahan lama setelah rangsangan, dan sering memburuk pada malam hari, sehingga memerlukan perawatan saluran akar atau tindakan lain oleh dokter gigi.",
     solusi: "Menghindari makanan dan minuman yang terlalu panas, dingin, atau manis, menjaga kebersihan gigi, dan segera melakukan pemeriksaan ke dokter gigi untuk menentukan kondisi pulpa.",
+    area: {AreaAnatomi.pulpa},
   ),
   "P3": Penyakit(
     kode: "P3",
@@ -80,6 +82,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Penyakit Pulpa & Periapikal",
     deskripsi: "Keadaan ketika jaringan pulpa mengalami kematian sehingga gigi kehilangan vitalitas pulpa. Dapat terjadi akibat perkembangan penyakit pulpa, karies yang tidak dirawat, trauma, atau gangguan lain yang menyebabkan kerusakan jaringan pulpa.",
     solusi: "Segera melakukan pemeriksaan ke dokter gigi karena jaringan pulpa kemungkinan sudah tidak vital. Perawatan dapat berupa perawatan saluran akar atau tindakan lain sesuai hasil pemeriksaan.",
+    area: {AreaAnatomi.pulpa},
   ),
   "P4": Penyakit(
     kode: "P4",
@@ -89,6 +92,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Penyakit Pulpa & Periapikal",
     deskripsi: "Akumulasi eksudat purulen (nanah) yang terlokalisasi di daerah periapikal (ujung akar gigi), sebagai respons inflamasi akut terhadap infeksi bakteri yang berasal dari sistem saluran akar yang nekrotik.",
     solusi: "Segera melakukan pemeriksaan ke dokter gigi karena terdapat kemungkinan infeksi pada jaringan sekitar akar gigi. Penanganan dapat berupa drainase, perawatan saluran akar, atau tindakan lain sesuai kondisi.",
+    area: {AreaAnatomi.periapikal, AreaAnatomi.pulpa},
   ),
   "P5": Penyakit(
     kode: "P5",
@@ -98,6 +102,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Penyakit Periodontal",
     deskripsi: "Peradangan pada gingiva yang umumnya ditandai dengan kemerahan, pembengkakan, dan perdarahan gingiva tanpa kehilangan perlekatan periodontal akibat periodontitis. Kondisi ini dapat bersifat reversibel apabila faktor penyebabnya dikendalikan.",
     solusi: "Menjaga kebersihan gigi dan gusi dengan menyikat gigi secara teratur menggunakan teknik yang benar, membersihkan sela-sela gigi, serta melakukan scaling apabila diperlukan.",
+    area: {AreaAnatomi.gusi},
   ),
   "P6": Penyakit(
     kode: "P6",
@@ -107,6 +112,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Penyakit Periodontal",
     deskripsi: "Penyakit inflamasi kronis pada jaringan periodontal yang ditandai dengan destruksi progresif jaringan pendukung gigi, meliputi gingiva, ligamen periodontal, sementum akar, dan tulang alveolar, akibat respons imun-inflamasi host terhadap biofilm bakteri subgingival.",
     solusi: "Menjaga kebersihan mulut, membersihkan plak dan karang gigi, serta melakukan pemeriksaan ke dokter gigi untuk mendapatkan perawatan jaringan periodontal yang sesuai.",
+    area: {AreaAnatomi.periodontal, AreaAnatomi.gusi},
   ),
   "P7": Penyakit(
     kode: "P7",
@@ -116,6 +122,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Penyakit Periodontal",
     deskripsi: "Infeksi bakteri akut atau kronis yang terlokalisasi pada jaringan periodontal, khususnya di dalam kantong periodontal. Terjadi akibat akumulasi bakteri anaerob gram-negatif yang terjebak di dalam kantong periodontal yang dalam.",
     solusi: "Menjaga kebersihan gigi dan gusi, berkumur dengan air bersih atau air garam hangat, serta segera melakukan pemeriksaan ke dokter gigi untuk menangani sumber infeksi dan nanah. Mengonsumsi obat dan antibiotik sesuai resep dan anjuran dokter gigi.",
+    area: {AreaAnatomi.periodontal, AreaAnatomi.gusi},
   ),
   "P8": Penyakit(
     kode: "P8",
@@ -125,6 +132,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Penyakit Periodontal",
     deskripsi: "Peradangan jaringan gusi di sekitar mahkota gigi yang sedang atau sebagian mengalami erupsi, terutama pada gigi molar ketiga. Dapat menyebabkan nyeri, kemerahan, pembengkakan jaringan gusi, dan kesulitan membuka mulut atau mengunyah.",
     solusi: "Menjaga kebersihan area gigi yang tumbuh sebagian, membersihkan sisa makanan di sekitar gigi dengan hati-hati, dan melakukan pemeriksaan ke dokter gigi untuk mendapatkan penanganan yang sesuai.",
+    area: {AreaAnatomi.gusi},
   ),
   "P9": Penyakit(
     kode: "P9",
@@ -134,6 +142,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Kerusakan Jaringan Keras Gigi",
     deskripsi: "Lesi karies yang masih terbatas pada enamel, dengan tanda awal berupa bercak putih atau perubahan warna dan permukaan gigi yang kasar. Sebelum terbentuk lubang, lesi masih dapat mengalami remineralisasi apabila faktor penyebabnya dikendalikan.",
     solusi: "Menyikat gigi secara rutin dengan pasta gigi berfluoride, mengurangi makanan dan minuman manis, membersihkan sela-sela gigi, serta memeriksakan gigi secara berkala agar lesi awal dapat diremineralisasi atau dirawat sebelum berlubang.",
+    area: {AreaAnatomi.email},
   ),
   "P10": Penyakit(
     kode: "P10",
@@ -143,6 +152,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Kerusakan Jaringan Keras Gigi",
     deskripsi: "Lesi karies yang telah menembus enamel dan meluas ke dentin, namun belum mencapai pulpa. Biasanya terlihat sebagai lubang pada gigi dan menimbulkan ngilu terhadap rangsangan dingin atau manis.",
     solusi: "Menjaga kebersihan gigi, mengurangi makanan dan minuman tinggi gula, menggunakan pasta gigi berfluoride, dan memeriksakan diri ke dokter gigi untuk penambalan sebelum lubang makin dalam.",
+    area: {AreaAnatomi.dentin, AreaAnatomi.email},
   ),
   "P11": Penyakit(
     kode: "P11",
@@ -152,6 +162,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Kerusakan Jaringan Keras Gigi",
     deskripsi: "Kerusakan/kehilangan struktur jaringan keras gigi yang disebabkan oleh gesekan mekanis dari benda atau zat asing, bukan dari kontak gigi dengan gigi. Proses patologis ini berbeda dari atrisi (gesekan gigi dengan gigi) maupun erosi (pelarutan kimia).",
     solusi: "Menghindari kebiasaan menyikat gigi terlalu keras, menggunakan sikat gigi berbulu lembut, menggunakan teknik menyikat gigi yang benar, dan melakukan pemeriksaan ke dokter gigi.",
+    area: {AreaAnatomi.permukaan, AreaAnatomi.email},
   ),
   "P12": Penyakit(
     kode: "P12",
@@ -161,6 +172,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Kerusakan Jaringan Keras Gigi",
     deskripsi: "Keausan jaringan keras gigi akibat kontak gigi dengan gigi tanpa perantara makanan, umumnya akibat bruxism, sehingga permukaan kunyah tampak datar.",
     solusi: "Mengurangi kebiasaan menggertakkan atau mengatupkan gigi, mengelola stres, menghindari makanan yang sangat keras, dan memeriksakan diri ke dokter gigi untuk dibuatkan pelindung gigi bila menggertakkan gigi saat tidur.",
+    area: {AreaAnatomi.permukaan, AreaAnatomi.email},
   ),
   "P13": Penyakit(
     kode: "P13",
@@ -170,6 +182,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Kerusakan Jaringan Keras Gigi",
     deskripsi: "Hilangnya jaringan keras gigi akibat asam yang bukan berasal dari bakteri, baik dari makanan dan minuman asam maupun asam lambung (muntah atau refluks).",
     solusi: "Mengurangi konsumsi makanan dan minuman asam, berkumur dengan air putih setelah mengonsumsinya, tidak menyikat gigi segera setelahnya (tunggu sekitar 30 menit), menggunakan pasta gigi berfluoride, dan memeriksakan diri bila sering muntah atau mengalami refluks asam lambung.",
+    area: {AreaAnatomi.permukaan, AreaAnatomi.email},
   ),
   "P14": Penyakit(
     kode: "P14",
@@ -179,6 +192,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Kerusakan Jaringan Keras Gigi",
     deskripsi: "Kehilangan jaringan keras gigi berbentuk baji pada daerah leher gigi akibat beban gigitan berlebih dan berulang, misalnya pada bruxism, yang menyebabkan gigi melentur dan strukturnya melemah.",
     solusi: "Memeriksakan diri ke dokter gigi untuk mengevaluasi kebiasaan menggertakkan gigi dan tekanan gigitan. Dokter dapat menyarankan pelindung gigi (night guard) dan menambal lekukan. Hindari menyikat gigi terlalu keras.",
+    area: {AreaAnatomi.permukaan, AreaAnatomi.gusi},
   ),
   "P15": Penyakit(
     kode: "P15",
@@ -188,6 +202,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Kerusakan Jaringan Keras Gigi",
     deskripsi: "Nyeri tajam singkat yang muncul dari dentin yang terekspos sebagai respons terhadap rangsangan termal, evaporatif, taktil, osmotik, atau kimia, yang tidak dapat diatribusikan pada defek atau patologi gigi lainnya.",
     solusi: "Menggunakan pasta gigi khusus gigi sensitif, menyikat gigi dengan sikat berbulu lembut, menghindari pemicu ngilu, dan melakukan pemeriksaan apabila keluhan berlanjut.",
+    area: {AreaAnatomi.dentin},
   ),
   "P16": Penyakit(
     kode: "P16",
@@ -197,6 +212,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Kerusakan Jaringan Keras Gigi",
     deskripsi: "Kerusakan atau patahnya sebagian struktur gigi yang dapat melibatkan enamel, dentin, sementum, dan/atau akar. Penanganannya bergantung pada lokasi, kedalaman, luas fraktur, serta keterlibatan pulpa dan jaringan pendukung gigi.",
     solusi: "Menghindari penggunaan gigi yang patah untuk menggigit makanan keras, menjaga kebersihan area gigi, dan segera melakukan pemeriksaan ke dokter gigi untuk menentukan tindakan perbaikan.",
+    area: {AreaAnatomi.email, AreaAnatomi.dentin},
   ),
   "P17": Penyakit(
     kode: "P17",
@@ -206,6 +222,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Mukosa Mulut, Pertumbuhan, Oklusi & Bedah",
     deskripsi: "Ulserasi mukosa mulut yang berulang, tidak menular, dan menyakitkan. SAR merupakan penyakit mukosa mulut yang paling umum dijumpai di masyarakat, sering disebut sariawan dalam bahasa sehari-hari.",
     solusi: "Menjaga kebersihan mulut, menghindari makanan pedas, terlalu asam, atau yang dapat mengiritasi luka, memperbanyak konsumsi vitamin C dari buah yang tidak terlalu asam (misalnya jambu biji dan pepaya), serta memeriksakan diri jika sariawan sering kambuh atau tidak kunjung sembuh.",
+    area: {AreaAnatomi.mukosa},
   ),
   "P18": Penyakit(
     kode: "P18",
@@ -215,6 +232,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Mukosa Mulut, Pertumbuhan, Oklusi & Bedah",
     deskripsi: "Inflamasi pada komisura bibir (sudut mulut), juga disebut angular stomatitis atau perleche, yang ditandai dengan eritema, fisura, ulserasi, dan krusta. Kondisi ini bersifat multifaktorial dengan etiologi infeksius maupun non-infeksius.",
     solusi: "Menjaga kebersihan dan kondisi sudut bibir, menghindari kebiasaan menjilat bibir, menjaga area tetap bersih, memperbanyak konsumsi makanan atau buah yang kaya vitamin C (misalnya jeruk, jambu biji, dan pepaya), serta memeriksakan diri apabila luka menetap atau sering kambuh.",
+    area: {AreaAnatomi.mukosa},
   ),
   "P19": Penyakit(
     kode: "P19",
@@ -224,6 +242,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Mukosa Mulut, Pertumbuhan, Oklusi & Bedah",
     deskripsi: "Kondisi ketika gigi gagal tumbuh dengan sempurna karena terhalang oleh gigi lain atau struktur di sekitarnya, paling sering pada gigi molar ketiga (gigi bungsu). Dapat tidak bergejala, atau menimbulkan nyeri atau rasa tertekan di bagian belakang rahang, dan berisiko memicu perikoronitis, kerusakan gigi di dekatnya, atau kista.",
     solusi: "Segera memeriksakan diri ke dokter gigi untuk pemeriksaan dan foto rontgen guna memastikan posisi gigi yang tidak tumbuh sempurna. Menjaga kebersihan area belakang rahang, dan tidak menekan, mengorek, atau mencabut gigi sendiri.",
+    area: {AreaAnatomi.gusi, AreaAnatomi.periodontal},
   ),
   "P20": Penyakit(
     kode: "P20",
@@ -233,6 +252,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Mukosa Mulut, Pertumbuhan, Oklusi & Bedah",
     deskripsi: "Ketidaksesuaian hubungan antara gigi-geligi rahang atas dan rahang bawah saat gigi berkontak (oklusi), atau ketidaksesuaian posisi gigi dalam lengkung rahang. Dapat memengaruhi fungsi pengunyahan, bicara, estetika, dan kesehatan periodontal.",
     solusi: "Melakukan pemeriksaan ke dokter gigi atau dokter gigi spesialis ortodonti untuk mengetahui kondisi susunan gigi dan menentukan perawatan yang sesuai, seperti perawatan ortodonti.",
+    area: {AreaAnatomi.oklusi},
   ),
   "P21": Penyakit(
     kode: "P21",
@@ -242,6 +262,7 @@ const Map<String, Penyakit> penyakit = {
     kategori: "Mukosa Mulut, Pertumbuhan, Oklusi & Bedah",
     deskripsi: "Peradangan pada soket gigi setelah pencabutan gigi yang umumnya terjadi ketika bekuan darah pada soket tidak terbentuk dengan baik atau mengalami pelepasan terlalu dini. Dapat menyebabkan nyeri yang cukup kuat dan dapat menjalar ke area sekitar rahang atau telinga.",
     solusi: "Segera melakukan pemeriksaan ke dokter gigi, terutama setelah pencabutan gigi. Dokter dapat melakukan evaluasi dan perawatan lokal pada soket bekas pencabutan sesuai kondisi.",
+    area: {AreaAnatomi.periapikal, AreaAnatomi.gusi},
   ),
 };
 

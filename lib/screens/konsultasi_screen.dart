@@ -5,6 +5,7 @@ import '../logic/diagnosa.dart';
 import '../models/kelompok_gejala.dart';
 import '../theme/app_theme.dart';
 import '../widgets/tentang_metode.dart';
+import 'anatomi_screen.dart';
 import 'hasil_screen.dart';
 
 class KonsultasiScreen extends StatefulWidget {
@@ -38,6 +39,11 @@ class _KonsultasiScreenState extends State<KonsultasiScreen> {
   void _hapusPencarian() {
     _pencarian.clear();
     _ubahPencarian('');
+  }
+
+  void _bukaAnatomi() {
+    Navigator.of(context)
+        .push(MaterialPageRoute<void>(builder: (_) => const AnatomiScreen()));
   }
 
   void _toggle(String kode) {
@@ -82,6 +88,12 @@ class _KonsultasiScreenState extends State<KonsultasiScreen> {
           slivers: [
             SliverToBoxAdapter(
               child: _Header(onTentang: () => tampilkanTentangMetode(context)),
+            ),
+            SliverToBoxAdapter(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(20, 10, 20, 8),
+                child: _KartuAnatomi(onTap: _bukaAnatomi),
+              ),
             ),
             PinnedHeaderSliver(
               child: ColoredBox(
@@ -144,6 +156,75 @@ class _KonsultasiScreenState extends State<KonsultasiScreen> {
         jumlah: _dipilih.length,
         onReset: _reset,
         onDiagnosa: _diagnosa,
+      ),
+    );
+  }
+}
+
+class _KartuAnatomi extends StatelessWidget {
+  const _KartuAnatomi({required this.onTap});
+
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final textTheme = Theme.of(context).textTheme;
+    return Semantics(
+      button: true,
+      label: 'Buka model anatomi gigi',
+      child: Material(
+        color: AppColors.surface,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(18),
+          side: const BorderSide(color: AppColors.divider),
+        ),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          key: const Key('buka-anatomi'),
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+            child: Row(
+              children: [
+                Container(
+                  width: 44,
+                  height: 44,
+                  decoration: BoxDecoration(
+                    color: AppColors.tealSoft,
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: const Icon(
+                    Icons.threed_rotation,
+                    size: 23,
+                    color: AppColors.teal,
+                  ),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text('Anatomi gigi', style: textTheme.titleSmall),
+                      const SizedBox(height: 2),
+                      Text(
+                        'Putar 360° dan buka mulut dengan ketukan.',
+                        style: textTheme.bodySmall,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 8),
+                const Icon(
+                  Icons.chevron_right,
+                  color: AppColors.inkMuted,
+                  size: 22,
+                ),
+              ],
+            ),
+          ),
+        ),
       ),
     );
   }
